@@ -22,9 +22,10 @@
 | IO rate std deviation  | 2.206487591815144            |
 | Test exec time sec     | 2360.304                     |
 
-##### CB with disks write:
+##### CB with disks write
 
 | ----- TestDFSIO -----  | write                        | 
+| ---------------------- |:----------------------------:|
 | Date & time            | Wed Jul 29 14:52:51 UTC 2015 | 
 | Number of files        | 500                          | 
 | Total MBytes processed | 512000.0                     | 
@@ -33,7 +34,7 @@
 | IO rate std deviation  | 0.536800920278951            |
 | Test exec time sec     | 6572.012                     |
 
-##### CB with disks read:
+##### CB with disks read
 
 | ----- TestDFSIO -----  | read                         |
 | ---------------------- |:----------------------------:|
@@ -45,9 +46,10 @@
 | IO rate std deviation  | 2.412624663763582            |
 | Test exec time sec     | 2244.657                     |
 
-##### CB with WASB write:
+##### CB with WASB write
 
 | ----- TestDFSIO -----  | write                        |
+| ---------------------- |:----------------------------:|
 | Date & time            | Wed Jul 29 17:24:45 UTC 2015 |
 | Number of files        | 500                          |
 | Total MBytes processed | 512000.0                     |
@@ -56,7 +58,7 @@
 | IO rate std deviation  | 21.491599499523748           |
 | Test exec time sec     | 896.824                      |
 
-##### CB with WASB read:
+##### CB with WASB read
 
 | ----- TestDFSIO -----  | read                         |
 | ---------------------- |:----------------------------:|
